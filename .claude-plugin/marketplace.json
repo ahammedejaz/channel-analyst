@@ -1,0 +1,15 @@
+{
+  "name": "channel-analyst",
+  "description": "Ask Claude about your own YouTube channel",
+  "owner": {
+    "name": "America Untangled"
+  },
+  "plugins": [
+    {
+      "name": "channel-analyst",
+      "source": "./plugins/channel-analyst",
+      "description": "Ask about your own YouTube channel: views, retention, where viewers leave, launches side by side. Read-only; the sign-in stays on your computer.",
+      "category": "productivity"
+    }
+  ]
+}

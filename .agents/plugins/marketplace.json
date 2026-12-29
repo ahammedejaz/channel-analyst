@@ -1,0 +1,20 @@
+{
+  "name": "channel-analyst",
+  "interface": {
+    "displayName": "Channel Analyst"
+  },
+  "plugins": [
+    {
+      "name": "channel-analyst",
+      "source": {
+        "source": "local",
+        "path": "./plugins/channel-analyst"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "channel-analyst",
+  "version": "1.0.0",
+  "description": "Ask about your own YouTube channel: views, retention, where viewers leave, launches side by side. Read-only; the sign-in stays on your computer.",
+  "author": {
+    "name": "America Untangled"
+  },
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "analytics",
+    "shorts",
+    "retention",
+    "creator"
+  ],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/setup/SKILL.md",
+      "interface": {
+        "displayName": "Channel Analyst",
+        "shortDescription": "Ask about your own YouTube channel",
+        "longDescription": "Ask about your own YouTube channel: views, retention, where viewers leave, launches side by side. Read-only; the sign-in stays on your computer. You connect your channel once with your own free Google Cloud client. No upload, edit or delete functions.",
+        "developerName": "America Untangled",
+        "category": "Productivity",
+        "capabilities": [
+          "Read"
+        ],
+        "defaultPrompt": [
+          "Set up Channel Analyst.",
+          "Which of my last 8 Shorts kept viewers longest, and where do they leave?",
+          "Compare the first 7 days of my last three videos."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png",
+        "brandColor": "#FFD400"
+      }
+    }
+  },
+  "homepage": "https://github.com/ahammedejaz/channel-analyst#readme",
+  "repository": "https://github.com/ahammedejaz/channel-analyst"
+}

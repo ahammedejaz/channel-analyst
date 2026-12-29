@@ -1,0 +1,30 @@
+{
+  "name": "channel-analyst",
+  "displayName": "Channel Analyst",
+  "version": "1.0.0",
+  "description": "Ask about your own YouTube channel: views, retention, where viewers leave, launches side by side. Read-only; the sign-in stays on your computer.",
+  "author": {
+    "name": "America Untangled"
+  },
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "analytics",
+    "shorts",
+    "retention",
+    "creator"
+  ],
+  "icon": "./assets/icon.png",
+  "network": {
+    "hosts": [
+      "youtube.googleapis.com",
+      "youtubeanalytics.googleapis.com",
+      "oauth2.googleapis.com",
+      "accounts.google.com",
+      "pypi.org",
+      "files.pythonhosted.org"
+    ]
+  },
+  "homepage": "https://github.com/ahammedejaz/channel-analyst#readme",
+  "repository": "https://github.com/ahammedejaz/channel-analyst"
+}
