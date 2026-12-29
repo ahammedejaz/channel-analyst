@@ -56,7 +56,7 @@ def setup():
     print("Installing into", ENV, flush=True)
     shutil.rmtree(ENV, ignore_errors=True)
     subprocess.run([exe, "-m", "venv", str(ENV)], check=True)
-    subprocess.run([str(PYTHON), "-m", "pip", "install", "--disable-pip-version-check", "-q", "-r", str(HERE / "requirements.txt")], check=True)
+    subprocess.run([str(PYTHON), "-m", "pip", "install", "--disable-pip-version-check", "--no-cache-dir", "-q", "-r", str(HERE / "requirements.txt")], check=True)
     STAMP.write_text(WANT)
     print("Installed. Next: connect a channel.")
 

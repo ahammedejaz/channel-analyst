@@ -170,8 +170,8 @@ class YouTube:
             row["analytics"] = {k: total[0][k] for k in ("views", "engagedViews", "averageViewDuration", "averageViewPercentage", "subscribersGained")}
             curve = sorted(self.query(video["videoId"], published(video), self.today, "elapsedVideoTimeRatio", "audienceWatchRatio,relativeRetentionPerformance"), key=lambda r: r["elapsedVideoTimeRatio"])
             if curve and row["seconds"]:
-                at = lambda s: next((r["audienceWatchRatio"] for r in curve if r["elapsedVideoTimeRatio"] * row["seconds"] >= s), None)
-                row["watchRatio"] = {"at1s": at(1), "at3s": at(3), "atHalf": at(row["seconds"] / 2), "atEnd": curve[-1]["audienceWatchRatio"]}
+                at = lambda s: next((round(r["audienceWatchRatio"], 3) for r in curve if r["elapsedVideoTimeRatio"] * row["seconds"] >= s), None)
+                row["watchRatio"] = {"at1s": at(1), "at3s": at(3), "atHalf": at(row["seconds"] / 2), "atEnd": round(curve[-1]["audienceWatchRatio"], 3)}
         return dict(videos=rows, nextPageToken=page["nextPageToken"], notes=NOTES + " Watch ratios count replays and can be above 1: compare videos with each other.")
 
     def compare(self, ids, days):
